@@ -1,0 +1,21 @@
+# Visual Studio / .NET derleme çıktıları
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.rsuser
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm64/
+*.log
+*.tmp
+*.cache
+TestResults/
+packages/
+*.nupkg
+.idea/
+.vscode/
