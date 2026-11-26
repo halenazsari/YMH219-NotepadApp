@@ -11,8 +11,8 @@ Uygulama kapatılıp açılsa bile notlar korunur.
 
 | | |
 |---|---|
-| **Adı Soyadı** | _Ad Soyad_ |
-| **Öğrenci No** | _Öğrenci numarası_ |
+| **Adı Soyadı** | _Halenaz SARI_ |
+| **Öğrenci No** | _240541008_ |
 
 ## Kullanılan Teknolojiler
 
